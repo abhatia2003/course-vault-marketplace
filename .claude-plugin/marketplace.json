@@ -1,12 +1,19 @@
 {
   "name": "course-vault-marketplace",
   "description": "Course Vault: build a personalised Obsidian study vault for a university course",
-  "owner": { "name": "Aayush Bhatia" },
+  "owner": {
+    "name": "Aayush Bhatia"
+  },
   "plugins": [
     {
       "name": "course-vault",
       "source": "./plugins/course-vault",
-      "description": "Turns a university course page, syllabus or pasted message into a personalised Obsidian study vault"
+      "description": "Turns a university course page, syllabus or pasted message into a personalised Obsidian study vault. Text only, no scripts."
+    },
+    {
+      "name": "course-vault-full",
+      "source": "./plugins/course-vault-full",
+      "description": "Course Vault with a build script, automatic reminders and a vault checker. Needs Python 3.8 or later."
     }
   ]
 }

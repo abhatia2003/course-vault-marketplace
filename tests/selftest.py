@@ -2,7 +2,7 @@
 """Fast checks for the course-vault scripts. Run: python3 tests/selftest.py"""
 import copy, datetime as dt, itertools, json, os, subprocess, sys, tempfile
 HERE = os.path.dirname(os.path.abspath(__file__))
-sys.path.insert(0, os.path.join(HERE, "..", "plugins", "course-vault", "skills", "course-vault", "scripts"))
+sys.path.insert(0, os.path.join(HERE, "..", "plugins", "course-vault-full", "skills", "course-vault", "scripts"))
 import build_vault as B
 
 BASE = {"course": {"code": "XY100", "name": "Test | Course: \"Quoted\"", "institution": "Uni", "traits": [], "homepage": "https://example.edu/xy100", "retrieved": "2027-01-11",
@@ -93,7 +93,7 @@ with tempfile.TemporaryDirectory() as tmp:
     p["vault"] = {"preset": "standard", "folders": {"tutorials": "Seminars"}, "role_notes": {"professor": ["Use football examples"]},
                   "custom_roles": [{"name": "Strict Tutor", "emoji": "🧱", "summary": "Pushes hard.", "when": "I ask for the strict tutor", "does": ["Asks for more detail"], "never": ["Insult the student"]}]}
     json.dump(p, open(prof, "w"))
-    script = os.path.join(HERE, "..", "plugins", "course-vault", "skills", "course-vault", "scripts", "build_vault.py")
+    script = os.path.join(HERE, "..", "plugins", "course-vault-full", "skills", "course-vault", "scripts", "build_vault.py")
     c, o = run(sys.executable, script, "build", prof, "--out", vault)
     ok("build", c == 0, o)
     c, o = run(sys.executable, script, "build", prof, "--out", vault)

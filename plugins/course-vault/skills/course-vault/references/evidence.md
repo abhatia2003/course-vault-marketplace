@@ -22,7 +22,7 @@ Ideas only; no text was copied.
 
 - [Education Agent Skills](https://github.com/GarethManning/education-agent-skills) by Gareth Manning (CC BY-SA 4.0): recalling before explanation but not on first exposure, separating assisted from unassisted results, diagnosing an error before correcting it, and weekly review led by the student's own reading of the evidence.
 - [Claude for Legal: law student](https://github.com/anthropics/claude-for-legal) by Anthropic: asking what a student can really sustain, labelling estimates, and re-planning from actual sessions.
-- [Skill authoring best practices](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/best-practices) by Anthropic: scripts for fragile steps, detail loaded only when needed, and a check after every build.
+- [Skill authoring best practices](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/best-practices) by Anthropic: ready-made files for the parts that must be exact, detail loaded only when needed, and a check after every build.
 
 ## If a student asks for something the evidence does not support
 
