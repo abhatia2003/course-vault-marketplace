@@ -33,7 +33,9 @@ If you ask for the optional Notion workflow, Claude copies the notes you choose 
 
 ## Your data
 
-Everything stays in the vault folder, apart from what you share with Claude in the conversation. The author collects nothing.
+The vault holds your course information and your own study notes. Claude is told to leave out the names and contact details of staff and other students, but files you add, such as slides, are kept as they are. The vault stays in the folder you choose. Claude processes what you share with it and the files it reads, and the optional Notion workflow copies notes to your own Notion. The author collects nothing.
+
+See the full [privacy policy](PRIVACY.md).
 
 ## Needs
 

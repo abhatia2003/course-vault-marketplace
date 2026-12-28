@@ -15,7 +15,7 @@ Contents: [Reading sources](#reading-sources) · [What to collect](#what-to-coll
 - **Login pages** (Canvas, Moodle, Blackboard). Ask for a paste or export. Never ask for a password.
 - **JavaScript pages** that come back nearly empty: try a browser tool if there is one, otherwise ask for a paste.
 
-Do not store other students' names, grades or contact details. Staff names and published work contacts are fine.
+**Leave people out.** Do not record the names, email addresses or other contact details of staff or other students. If the student may need them, the course page link is enough.
 
 ## What to collect
 
@@ -26,7 +26,6 @@ Leave out what is unknown.
 | Course code, name, institution, level | Code and name are the only ones required |
 | Semester name, start and end | Reminders stop after the end. If the course page does not say, look for the institution's official academic calendar, and record it as a source |
 | Homepage, and the day it was read | |
-| Staff | Name, role, weeks, published work contact |
 | Assessments | For each: name, weight, date, time, venue, format, open or closed book, what it covers, and whether it is an **exam**, an **assignment** or **other**, such as participation |
 | Topics and schedule | One row per lecture, in order. If the source only gives topics by week, use one row per week and number them by week |
 | Lecture numbers | Follow the course's own, such as `3a`. Otherwise number them in order and skip weeks without a lecture |
