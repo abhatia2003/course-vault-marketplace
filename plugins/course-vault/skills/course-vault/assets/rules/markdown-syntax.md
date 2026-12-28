@@ -1,7 +1,7 @@
 # Obsidian markdown
 
 **Links**
-- Between notes: `[[Note]]`, `[[Note|shown text]]`, `[[Note#Heading]]`. Never plain markdown links between notes. (Rule files under `.claude/` use normal links.)
+- Between notes: `[[Note]]`, `[[Note|shown text]]`, `[[Note#Heading]]`. Never plain markdown links between notes. (Files in `Guide/` use normal links.)
 - In a table, escape the pipe: `[[Note\|shown text]]`.
 
 **Callouts**

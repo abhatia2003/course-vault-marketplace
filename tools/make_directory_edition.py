@@ -127,14 +127,16 @@ own = {"audit", "customise", "sync-course-site"}             # written by hand b
 for w in CAT["workflows"]:
     if w["id"] not in own:
         write("rules/workflows/%s.md" % w["id"], static(read("workflows", w["id"] + ".md")))
+GUIDE = lambda t: t.replace("`.claude/rules/", "`Guide/")
 write("rules/quality-bar.md", static(read("rules/quality-bar.md")))
-write("rules/markdown-syntax.md", static(read("rules/markdown-syntax.md")))
+write("rules/markdown-syntax.md", static(read("rules/markdown-syntax.md").replace("(Rule files under `.claude/` use normal links.)", "(Files in `Guide/` use normal links.)")))
 
 sm = read("rules/study-methods.md")
 a, b = sm.index("Mistakes and key ideas go in"), sm.index("*Evidence, strong:* spacing is")
 sm = sm[:a] + QUEUE + "\n" + sm[b:]
 sm = sm.replace("the tool uses that to cap its gaps, but its exact schedule is a design choice, not a tested one", "the limits above follow that, but the exact schedule is a design choice, not a tested one")
 sm = re.sub(r"@@(if method:[^@]+|end)@@\n", "", sm)
+sm = sm.replace("S0065-2601(06)38002-1", "S0065-2601%2806%2938002-1")
 write("rules/study-methods.md", static(sm).replace("The student can switch", "**Only the methods with a section here are on.** The student can switch"))
 
 src = read("rules/sourcing-and-calibration.md")
@@ -158,7 +160,7 @@ write("rules/workflows/audit.md", """# `audit`
 
 Runs in [Auditor](../roles/auditor.md) role.
 
-1. List every note, then check them in this order. Search the files; do not judge from memory.
+1. List every note except those in `Guide/` and `Templates/`, then check them in this order. Search the files; do not judge from memory.
 
 | Check | Severity |
 | --- | --- |
@@ -178,11 +180,12 @@ Runs in [Auditor](../roles/auditor.md) role.
 4. Propose a fix plan and wait for approval. Never delete a note as part of a fix.
 5. Record today as the last audit in [[Vault Settings]].
 """)
-write("rules/workflows/customise.md", static(read("workflows/customise.md")
+write("rules/workflows/customise.md", static(GUIDE(read("workflows/customise.md"))
+    .replace("If the `course-vault` skill is installed, it can also add", "The `course-vault` skill can also add")
     .replace("| Reminders | `.claude/vault.conf` (`0` switches one off) |", "| Reminders | [[Vault Settings]] (`0` switches one off) |")
     .replace("| Note types or fields | `.claude/schemas.json`, then [frontmatter.md](../frontmatter.md) and `Templates/` to match |", "| Note types or fields | [frontmatter.md](../frontmatter.md), and `Templates/` to match |")
     .replace("| Audit exceptions | `.claude/audit-config.json` |", "| Audit exceptions | [[Vault Settings]] |")
-    .replace("Update the rule tree in `CLAUDE.md`", "Update the map in the vault's `CLAUDE.md`").replace("from the tree", "from the map").replace("A file the tree does not mention will not be read.", "A file the map does not mention may be missed.")))
+    .replace("Update the rule tree in `CLAUDE.md`", "Update the map in [[Vault Guide]]").replace("from the tree", "from the map").replace("A file the tree does not mention will not be read.", "A file the map does not mention may be missed.")))
 write("rules/workflows/sync-course-site.md", """# `sync course site`
 
 The course page and the semester are in [course-context.md](../course-context.md).
@@ -221,6 +224,6 @@ for i, x in enumerate(CAT["rules"], 1):
 c.append("## Rules\n\nRules never to break, numbered as in `assets/rules/hard-constraints.md`. Delete the ones not chosen, renumber, and add the student's own at the end.\n\n" + table(["Rule", "In"], [[", ".join(v), k] for k, v in n.items()]))
 write("rules/hard-constraints.md", "# Rules never to break\n\n" + "\n".join("%d. %s" % (i, x["text"]) for i, x in enumerate(CAT["rules"], 1)) + "\n\nIf a request conflicts with one of these, name the rule and offer the nearest thing that is allowed.\n")
 c.append("## Note types\n\nTemplates are in `assets/templates/`. Copy the ones whose folder is in the vault.\n\n" + table(["Type", "Name pattern", "Folder", "Template"], [["`%s`" % t, "`%s`" % s["example"], F.get(s["section"], "Most relevant"), s["template"]] for t, s in SCH.items()]))
-text = "\n".join(c)
+text = "\n".join(c).replace("with a sortable tracker", "with a tracker")
 open(os.path.join(SKILL, "references/catalogue.md"), "w", encoding="utf-8").write(text)
 print("written:", sum(len(f) for _, _, f in os.walk(KIT)), "files")

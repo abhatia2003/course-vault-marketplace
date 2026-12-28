@@ -14,7 +14,7 @@ Contents: [Sections](#sections) · [Roles](#roles) · [Workflows](#workflows) ·
 | `Study Log` | Review queue and study-session log | Standard, Full |
 | `Tutorials` | Tutorial or seminar sheets and notes | Standard, Full |
 | `Assignments` | Graded work, deadlines and feedback | Standard, Full |
-| `Weekly Practice` | Weekly problem sets with a sortable tracker | Full, for maths and coding courses |
+| `Weekly Practice` | Weekly problem sets with a tracker | Full, for maths and coding courses |
 | `Additional Readings` | Papers and articles, with a reading queue | Full; Standard for essay courses |
 | `Books` | Textbooks and which chapters matter | Full |
 | `Labs` | Lab prep, data and reports | Standard, Full, for lab courses |

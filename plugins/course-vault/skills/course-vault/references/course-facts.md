@@ -7,7 +7,7 @@ Contents: [Reading sources](#reading-sources) · [What to collect](#what-to-coll
 **Check the semester first.** Course pages are reused every term. Find the semester the page describes and compare it with the one the student is taking. If they differ, stop and tell the student; do not take dates from it.
 
 **Traps**
-- **Hidden text.** Page source often contains last term's content in HTML comments or collapsed sections. Use only what a visitor sees. If you extract text from raw HTML, remove `<!-- -->` blocks first.
+- **Hidden text.** Page source often contains last term's content in HTML comments or collapsed sections. Use only what a visitor sees. If you extract text from raw HTML, remove the comment blocks first.
 - **Struck-out or "TBC" values.** Record the current value, or leave it out and list it as an open question.
 - **Two sources disagree.** Do not choose silently. Record it as an open question, and ask if it affects an exam.
 - **Weekday mismatch.** If the source gives a weekday, check that it matches the date. This catches wrong-year mistakes.
@@ -29,7 +29,7 @@ Leave out what is unknown.
 | Assessments | For each: name, weight, date, time, venue, format, open or closed book, what it covers, and whether it is an **exam**, an **assignment** or **other**, such as participation |
 | Topics and schedule | One row per lecture, in order. If the source only gives topics by week, use one row per week and number them by week |
 | Lecture numbers | Follow the course's own, such as `3a`. Otherwise number them in order and skip weeks without a lecture |
-| Books, past-paper links, weekly problem sets | Link to papers; do not download them without asking |
+| Books, past-paper links, weekly problem sets | Link to papers; do not save copies without asking |
 | AI policy | One of the five below, plus the course's own wording |
 | Standing rules | For example "diagrams must be hand-drawn in the exam" |
 

@@ -2,7 +2,7 @@
 
 Turns your course information into an Obsidian study vault that Claude can also work in. Share a course page, a syllabus or a pasted message. Claude confirms the facts with you, helps you choose what goes in, shows a preview, then builds and checks the vault.
 
-Made for university and college students. This plugin contains only text: one skill with ready-made notes and instructions. It has no scripts, hooks or servers.
+Made for university and college students. This plugin contains only text: one skill with ready-made notes and instructions. It runs nothing on your computer.
 
 ## Try it
 
@@ -22,12 +22,12 @@ Missing or contradictory course details become open questions in your vault. The
 
 ## What it writes and fetches
 
-- **Writes:** Markdown notes and two small Obsidian settings files, in a new or empty folder that you choose.
+- **Writes:** Markdown notes, in a new or empty folder that you choose.
 - **Fetches:** the course page you share, using Claude's own web tools. If the page does not give the end of term, Claude may look for your university's academic calendar.
 
-The vault includes a `CLAUDE.md` and a `.claude/rules/` folder with the roles, rules and workflows you chose. They are plain text you can read and edit, and they guide Claude only when you work in that folder. The plugin does not change your Claude settings or permissions.
+The vault includes a `Vault Guide` note and a `Guide` folder with the roles, rules and workflows you chose. They are ordinary notes that you can read and edit, and they apply only to that vault. The plugin changes nothing outside the vault folder.
 
-Reminders, such as reviews that are due, appear when you start talking to Claude in the vault. Nothing runs in the background.
+To start a session in your vault, choose its folder in Claude and say "open my vault guide". Claude then follows your roles and rules, and mentions anything that is due, such as reviews. Nothing runs in the background.
 
 If you ask for the optional Notion workflow, Claude copies the notes you choose to your own Notion, using your own Notion connection.
 
@@ -39,14 +39,14 @@ See the full [privacy policy](PRIVACY.md).
 
 ## Needs
 
-Claude with access to a folder on your computer, such as Claude Code, and [Obsidian](https://obsidian.md) to view the vault.
+Claude with access to a folder on your computer, and [Obsidian](https://obsidian.md) to view the vault.
 
 ## If something goes wrong
 
 - **Claude says the folder is not empty:** choose a new or empty one. It never clears a folder to make room.
 - **Your course page needs a login:** paste the text or export it as a PDF.
 - **Links or notes look wrong:** say "audit" inside the vault.
-- **No reminders:** check `Vault Settings`. They also stop after the end of term.
+- **Claude is not following your roles, or gives no reminders:** say "open my vault guide", then check the `Vault Settings` note. They also stop after the end of term.
 
 For anything else, open an issue in this plugin's GitHub repository.
 

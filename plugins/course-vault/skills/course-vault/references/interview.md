@@ -49,13 +49,13 @@ Show the study methods from the catalogue with the evidence column. Say what it 
 ## Round 4: style and reminders
 
 1. **Teaching style** (if Professor is in): **Socratic** asks before telling; **guided** explains in small steps with checks; **direct** explains, then tests. Recommend guided. Whatever they pick, "just tell me" always works.
-2. **Reminders:** course-site check (daily), vault audit (weekly), reviews due. Claude looks for them when a session in the vault begins, and mentions only what is due. Each can be off, and all stop after the semester ends.
+2. **Reminders:** course-site check (daily), vault audit (weekly), reviews due. Claude looks for them after opening the vault guide, and mentions only what is due. Each can be off, and all stop after the semester ends.
 3. **Anything else?** Folder names (rename the note type to match, so "Seminars" holds `SEM03 - Topic`), extra folders, house rules ("always British English"), a workflow of their own.
 4. **Where should it live?** Suggest `~/Documents/<CODE> Vault`.
 
 ## Inventing a role
 
-Ask at most three questions: What should it do for you? When should it step in? What would annoy you if it did it? Then draft it in this shape and show it before adding it. Its file goes in `.claude/rules/roles/`.
+Ask at most three questions: What should it do for you? When should it step in? What would annoy you if it did it? Then draft it in this shape and show it before adding it. Its file goes in `Guide/roles/`.
 
 ```markdown
 # 🎤 Viva Panel

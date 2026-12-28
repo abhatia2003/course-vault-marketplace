@@ -65,7 +65,7 @@ Two or three questions on the most important points before new material. Wrong g
 ## Plan and reflect
 Start with when, where and what. Finish with one line: what worked, what to change.
 
-*Evidence, indirect:* "if X, then I will do Y" plans help people reach goals in general, d = 0.65 ([Gollwitzer 2006](https://doi.org/10.1016/S0065-2601(06)38002-1)). That figure is not specific to studying.
+*Evidence, indirect:* "if X, then I will do Y" plans help people reach goals in general, d = 0.65 ([Gollwitzer 2006](https://doi.org/10.1016/S0065-2601%2806%2938002-1)). That figure is not specific to studying.
 
 ## Weaker than they feel
 Re-reading, highlighting and writing summaries were all rated low-utility in Dunlosky 2013. They are fine as a first pass or for making a reference sheet. Pair them with questions.

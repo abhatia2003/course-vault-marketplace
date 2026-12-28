@@ -2,7 +2,7 @@
 
 Runs in [Auditor](../roles/auditor.md) role.
 
-1. List every note, then check them in this order. Search the files; do not judge from memory.
+1. List every note except those in `Guide/` and `Templates/`, then check them in this order. Search the files; do not judge from memory.
 
 | Check | Severity |
 | --- | --- |
