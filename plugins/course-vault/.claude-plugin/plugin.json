@@ -1,0 +1,9 @@
+{
+  "name": "course-vault",
+  "displayName": "Course Vault",
+  "version": "1.0.0",
+  "description": "Turns a university course page, syllabus or pasted message into a personalised Obsidian study vault, with study roles, workflows, reminders and evidence-based study methods the student chooses.",
+  "author": { "name": "Aayush Bhatia" },
+  "license": "MIT",
+  "keywords": ["obsidian", "study", "university", "notes", "spaced-repetition", "learning"]
+}

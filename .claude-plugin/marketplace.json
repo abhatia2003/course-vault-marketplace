@@ -1,0 +1,12 @@
+{
+  "name": "course-vault-marketplace",
+  "description": "Course Vault: build a personalised Obsidian study vault for a university course",
+  "owner": { "name": "Aayush Bhatia" },
+  "plugins": [
+    {
+      "name": "course-vault",
+      "source": "./plugins/course-vault",
+      "description": "Turns a university course page, syllabus or pasted message into a personalised Obsidian study vault"
+    }
+  ]
+}

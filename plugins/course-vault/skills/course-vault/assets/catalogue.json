@@ -1,0 +1,552 @@
+{
+ "sections": [
+  {
+   "id": "lectures",
+   "folder": "Lecture Notes",
+   "summary": "One note per lecture, plus concept notes",
+   "always": true
+  },
+  {
+   "id": "exams",
+   "folder": "Exam Practice",
+   "summary": "Past papers, practice sets, and your error log",
+   "always": true,
+   "folder_no_exam": "Practice",
+   "summary_no_exam": "Practice questions and your error log"
+  },
+  {
+   "id": "templates",
+   "folder": "Templates",
+   "summary": "Starter notes for every note type you use",
+   "always": true
+  },
+  {
+   "id": "study",
+   "folder": "Study Log",
+   "summary": "Review queue and study-session log",
+   "presets": [
+    "standard",
+    "full"
+   ]
+  },
+  {
+   "id": "tutorials",
+   "folder": "Tutorials",
+   "summary": "Tutorial or seminar sheets and notes",
+   "presets": [
+    "standard",
+    "full"
+   ]
+  },
+  {
+   "id": "assignments",
+   "folder": "Assignments",
+   "summary": "Graded work, deadlines and feedback",
+   "presets": [
+    "standard",
+    "full"
+   ]
+  },
+  {
+   "id": "practice",
+   "folder": "Weekly Practice",
+   "summary": "Weekly problem sets with a sortable tracker",
+   "presets": [
+    "full"
+   ],
+   "traits": [
+    "math",
+    "code"
+   ]
+  },
+  {
+   "id": "readings",
+   "folder": "Additional Readings",
+   "summary": "Papers and articles, with a reading queue",
+   "presets": [
+    "full"
+   ],
+   "also": {
+    "standard": [
+     "essay"
+    ]
+   }
+  },
+  {
+   "id": "books",
+   "folder": "Books",
+   "summary": "Textbooks and which chapters matter",
+   "presets": [
+    "full"
+   ]
+  },
+  {
+   "id": "labs",
+   "folder": "Labs",
+   "summary": "Lab prep, data and reports",
+   "presets": [
+    "standard",
+    "full"
+   ],
+   "traits": [
+    "lab"
+   ]
+  },
+  {
+   "id": "essays",
+   "folder": "Essays",
+   "summary": "Essay plans, thesis statements and feedback",
+   "presets": [
+    "standard",
+    "full"
+   ],
+   "traits": [
+    "essay"
+   ]
+  }
+ ],
+ "roles": [
+  {
+   "id": "librarian",
+   "name": "Librarian",
+   "emoji": "🗂",
+   "always": true,
+   "summary": "Files notes, keeps indexes and links tidy. The default role.",
+   "try": "I added this week's slides"
+  },
+  {
+   "id": "auditor",
+   "name": "Auditor",
+   "emoji": "🔍",
+   "always": true,
+   "summary": "Checks the vault for broken links, gaps and stale notes. Never deletes on its own.",
+   "try": "audit"
+  },
+  {
+   "id": "professor",
+   "name": "Professor",
+   "emoji": "🎓",
+   "presets": [
+    "minimal",
+    "standard",
+    "full"
+   ],
+   "summary": "Teaches a topic. You choose the style: Socratic, guided or direct.",
+   "try": "teach me week 3"
+  },
+  {
+   "id": "examiner",
+   "name": "Examiner",
+   "emoji": "📝",
+   "presets": [
+    "standard",
+    "full"
+   ],
+   "summary": "Sets questions under exam conditions, gives no hints, then marks against a rubric.",
+   "try": "generate exam on weeks 1-4",
+   "wants": "exam"
+  },
+  {
+   "id": "coach",
+   "name": "Study Coach",
+   "emoji": "🗓",
+   "presets": [
+    "standard",
+    "full"
+   ],
+   "summary": "Decides what to study today from your review queue, weak spots and deadlines.",
+   "try": "plan my study session"
+  },
+  {
+   "id": "mentor",
+   "name": "Mentor",
+   "emoji": "🧭",
+   "presets": [
+    "full"
+   ],
+   "summary": "Reads your error log for patterns and tells you plainly what you are avoiding.",
+   "try": "what should I work on, honestly?"
+  },
+  {
+   "id": "learner",
+   "name": "Curious Learner",
+   "emoji": "🙋",
+   "presets": [
+    "full"
+   ],
+   "summary": "Plays a classmate who doesn't get it. You explain; it asks the awkward questions.",
+   "try": "let me teach you this topic"
+  },
+  {
+   "id": "skeptic",
+   "name": "Skeptic",
+   "emoji": "⚖️",
+   "presets": [
+    "full"
+   ],
+   "summary": "Attacks your argument or proof to find the weakest step before a marker does.",
+   "try": "poke holes in this",
+   "also": {
+    "standard": [
+     "essay",
+     "math"
+    ]
+   }
+  },
+  {
+   "id": "debugger",
+   "name": "Debugging Coach",
+   "emoji": "🐛",
+   "traits": [
+    "code"
+   ],
+   "presets": [
+    "standard",
+    "full"
+   ],
+   "summary": "Helps you find the bug yourself: reproduce, narrow down, explain, fix.",
+   "try": "my code fails on this input"
+  },
+  {
+   "id": "labpartner",
+   "name": "Lab Partner",
+   "emoji": "🧪",
+   "traits": [
+    "lab"
+   ],
+   "presets": [
+    "standard",
+    "full"
+   ],
+   "summary": "Pre-lab prep, error analysis and report structure. Never invents data.",
+   "try": "help me prep for lab 2"
+  },
+  {
+   "id": "writingtutor",
+   "name": "Writing Tutor",
+   "emoji": "✍️",
+   "traits": [
+    "essay"
+   ],
+   "presets": [
+    "standard",
+    "full"
+   ],
+   "summary": "Tests your thesis, structure and evidence. Gives feedback, does not ghost-write.",
+   "try": "feedback on my outline"
+  },
+  {
+   "id": "researcher",
+   "name": "Research Guide",
+   "emoji": "🔎",
+   "presets": [
+    "full"
+   ],
+   "summary": "Finds and vets real sources, and records where each came from.",
+   "try": "find readings on this topic",
+   "also": {
+    "standard": [
+     "essay"
+    ]
+   }
+  }
+ ],
+ "workflows": [
+  {
+   "id": "ingest",
+   "always": true,
+   "command": "ingest",
+   "summary": "File new material: slides, readings, papers, your own notes"
+  },
+  {
+   "id": "audit",
+   "always": true,
+   "command": "audit",
+   "summary": "Run the vault checker and propose fixes"
+  },
+  {
+   "id": "customise",
+   "always": true,
+   "command": "customise vault",
+   "summary": "Add, change or switch off roles, rules, workflows and study methods"
+  },
+  {
+   "id": "teach",
+   "command": "teach <topic>",
+   "presets": [
+    "minimal",
+    "standard",
+    "full"
+   ],
+   "needs_role": "professor",
+   "summary": "Learn a topic, then save the result as a note"
+  },
+  {
+   "id": "quiz-me",
+   "command": "quiz me [topic] [n]",
+   "presets": [
+    "minimal",
+    "standard",
+    "full"
+   ],
+   "summary": "One question at a time, weak spots first"
+  },
+  {
+   "id": "study-session",
+   "command": "study session [minutes]",
+   "presets": [
+    "standard",
+    "full"
+   ],
+   "needs_role": "coach",
+   "summary": "A planned session: recall, practise, check alone, log"
+  },
+  {
+   "id": "mark",
+   "command": "mark <file>",
+   "presets": [
+    "standard",
+    "full"
+   ],
+   "summary": "Score an attempt and log each error"
+  },
+  {
+   "id": "generate-exam",
+   "command": "generate exam <topic>",
+   "presets": [
+    "standard",
+    "full"
+   ],
+   "needs_role": "examiner",
+   "summary": "Original practice paper at your course's level, solutions kept separate",
+   "wants": "exam"
+  },
+  {
+   "id": "gap-check",
+   "command": "gap check",
+   "presets": [
+    "standard",
+    "full"
+   ],
+   "summary": "Syllabus topics against your notes and practice"
+  },
+  {
+   "id": "summarise",
+   "command": "summarise <scope>",
+   "presets": [
+    "standard",
+    "full"
+   ],
+   "summary": "Condensed reference sheet, ending in self-test questions"
+  },
+  {
+   "id": "find-questions",
+   "command": "find questions <topic>",
+   "presets": [
+    "full"
+   ],
+   "summary": "Source practice from real courses, checked for difficulty"
+  },
+  {
+   "id": "weekly-review",
+   "command": "weekly review",
+   "presets": [
+    "full"
+   ],
+   "needs_role": "coach",
+   "summary": "Ten minutes: what the evidence says, and one change for next week"
+  },
+  {
+   "id": "log-learnings",
+   "command": "log learnings <week>",
+   "presets": [
+    "full"
+   ],
+   "summary": "Record patterns across finished problems"
+  },
+  {
+   "id": "sync-course-site",
+   "command": "sync course site",
+   "presets": [
+    "standard",
+    "full"
+   ],
+   "needs": "homepage",
+   "summary": "Compare the course page with your syllabus and report changes"
+  },
+  {
+   "id": "export-notion",
+   "command": "export to notion",
+   "presets": [],
+   "summary": "Copy hard-won notes into a Notion database (needs the Notion connector)"
+  }
+ ],
+ "methods": [
+  {
+   "id": "retrieve-first",
+   "name": "Recall before review",
+   "presets": [
+    "minimal",
+    "standard",
+    "full"
+   ],
+   "evidence": "Strong",
+   "summary": "For topics you have already met, you try from memory before Claude explains"
+  },
+  {
+   "id": "spaced-review",
+   "name": "Spaced review queue",
+   "presets": [
+    "standard",
+    "full"
+   ],
+   "needs_section": "study",
+   "evidence": "Strong",
+   "summary": "Things you got wrong come back on spaced dates, timed to your exam or the end of term"
+  },
+  {
+   "id": "solo-check",
+   "name": "Solo check",
+   "presets": [
+    "standard",
+    "full"
+   ],
+   "evidence": "Promising",
+   "summary": "Sessions end with one question you do with no AI help, logged separately"
+  },
+  {
+   "id": "worked-examples",
+   "name": "Worked examples that fade",
+   "presets": [
+    "standard",
+    "full"
+   ],
+   "traits": [
+    "math",
+    "code",
+    "lab"
+   ],
+   "evidence": "Good",
+   "summary": "New procedures: full example, then a part-finished one, then solo"
+  },
+  {
+   "id": "mixed-practice",
+   "name": "Mixed practice",
+   "presets": [
+    "standard",
+    "full"
+   ],
+   "traits": [
+    "math",
+    "code"
+   ],
+   "evidence": "Good",
+   "summary": "Practice sets mix problem types so you must choose the method"
+  },
+  {
+   "id": "self-explain",
+   "name": "Explain why",
+   "presets": [
+    "standard",
+    "full"
+   ],
+   "evidence": "Good",
+   "summary": "Short 'why does this step hold?' prompts while you learn"
+  },
+  {
+   "id": "confidence",
+   "name": "Confidence check",
+   "presets": [
+    "full"
+   ],
+   "evidence": "Mixed",
+   "summary": "You rate confidence before answering, so you can see where you misjudge"
+  },
+  {
+   "id": "prequestions",
+   "name": "Questions before the lecture",
+   "presets": [
+    "full"
+   ],
+   "evidence": "Narrow",
+   "summary": "Two or three questions on the key points before new material"
+  },
+  {
+   "id": "session-plan",
+   "name": "Plan and reflect",
+   "presets": [
+    "full"
+   ],
+   "evidence": "Indirect",
+   "summary": "Set when, where and what at the start; one line of reflection at the end"
+  }
+ ],
+ "rules": [
+  {
+   "id": "no-delete",
+   "always": true,
+   "text": "Never delete or move a file the student made without confirmation that names that file."
+  },
+  {
+   "id": "no-invention",
+   "always": true,
+   "text": "Never invent a source, quotation, date, data point, or anything about an exam. If it is not in the vault or a source you opened, say so and tag it `#unverified`."
+  },
+  {
+   "id": "preserve-prose",
+   "always": true,
+   "text": "Never overwrite the student's own writing. Add under a `## Claude's additions — <subtopic>` heading, tagged `#ai-generated`."
+  },
+  {
+   "id": "graded-work",
+   "always": true,
+   "text": "Graded work belongs to the student. Follow the AI policy in [course-context.md](course-context.md). Unless it clearly allows AI writing, do not write anything to be submitted."
+  },
+  {
+   "id": "solutions-apart",
+   "presets": [
+    "standard",
+    "full"
+   ],
+   "text": "Never put solutions in the same file as questions the student has not attempted."
+  },
+  {
+   "id": "dates-confirm",
+   "presets": [
+    "standard",
+    "full"
+   ],
+   "text": "Never change a key date in `Home.md` without confirmation. Show the old value, the new value and the source."
+  },
+  {
+   "id": "frontmatter-flag",
+   "presets": [
+    "standard",
+    "full"
+   ],
+   "text": "Never silently change frontmatter the student edited by hand. Flag the conflict."
+  },
+  {
+   "id": "section-folders",
+   "presets": [
+    "full"
+   ],
+   "text": "Do not create notes outside the section folders in [vault-structure.md](vault-structure.md)."
+  },
+  {
+   "id": "calibrate",
+   "presets": [
+    "full"
+   ],
+   "text": "Never add a generated or sourced practice question without stating how its difficulty compares with this course ([sourcing-and-calibration.md](sourcing-and-calibration.md))."
+  },
+  {
+   "id": "no-spoilers",
+   "presets": [
+    "full"
+   ],
+   "needs_style": "socratic",
+   "text": "In Professor mode, never open with the key idea or the solution. Probe first, unless the student asks outright or it is a definition or notation."
+  }
+ ]
+}
